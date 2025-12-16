@@ -115,7 +115,7 @@ node -v
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/shanuziyaparveencp/GitHub-Issue-Analyzer
 cd github-issue-analyzer
 ```
 
@@ -261,28 +261,6 @@ In all cases, meaningful error messages are returned without crashing the server
 
 ---
 
-## How to Run the Server
-
-### Prerequisites
-
-* Node.js v18 or later
-
-### Steps
-
-```bash
-git clone <repository-url>
-cd github-issue-analyzer
-npm install
-npm start
-```
-
-The server will start at:
-
-```
-http://localhost:3000
-```
-
----
 
 ## AI Assistance Used (As Requested)
 
